@@ -1,0 +1,12 @@
+{
+  "name": "standalone-browser-mp3-radio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {},
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "xmldom": "^0.1.31"
+  }
+}
